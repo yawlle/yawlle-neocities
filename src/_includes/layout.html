@@ -38,7 +38,7 @@ Well well, internet is still nice, i suppose...
     />
   </head>
   <body>
-    <img src="/graphics/gr_pompom.gif" class="float-gif" />
+    <img src="/graphics/gr_cp.gif" class="float-gif" />
     <div class="main-container">
       <div class="left">
         <div class="header">
@@ -76,10 +76,8 @@ Well well, internet is still nice, i suppose...
           </button>
           <div class="panel-inner">
             <div class="banner-text">
-              {{ content }}
-              {% if page.url contains "/blog/posts/" %}
-                {% include "comments.html" %}
-              {% endif %}
+              {{ content }} {% if page.url contains "/blog/posts/" %} {% include
+              "comments.html" %} {% endif %}
             </div>
           </div>
         </div>
