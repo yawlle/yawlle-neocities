@@ -2,7 +2,9 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  cursor: url("/graphics/cur_pompom.png") 0 0, auto;
+  cursor:
+    url("/graphics/cur_pompom.png") 0 0,
+    auto;
 }
 
 @font-face {
@@ -322,6 +324,32 @@ body {
   padding: 5px;
   margin-right: 5px;
   font-family: "Aldrich";
+}
+
+/* ---------- english / português toggle ---------- */
+.lang-toggle {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.lang-toggle .tag-btn {
+  cursor: pointer;
+}
+
+.lang-toggle .tag-btn.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.banner-text [data-lang] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.banner-text [data-lang][hidden] {
+  display: none;
 }
 
 .img-to-blog-center {

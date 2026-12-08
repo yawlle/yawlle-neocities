@@ -1,0 +1,29 @@
+<div class="lang-toggle" role="group" aria-label="language">
+  <button type="button" class="tag-btn active" data-lang-btn="en" aria-pressed="true">
+    english
+  </button>
+  <button type="button" class="tag-btn" data-lang-btn="pt" aria-pressed="false">
+    português
+  </button>
+</div>
+<script>
+  (function () {
+    var toggle = document.currentScript.previousElementSibling;
+    var buttons = toggle.querySelectorAll("[data-lang-btn]");
+    function setLang(lang) {
+      document.querySelectorAll("[data-lang]").forEach(function (el) {
+        el.hidden = el.getAttribute("data-lang") !== lang;
+      });
+      buttons.forEach(function (btn) {
+        var on = btn.getAttribute("data-lang-btn") === lang;
+        btn.classList.toggle("active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setLang(btn.getAttribute("data-lang-btn"));
+      });
+    });
+  })();
+</script>
