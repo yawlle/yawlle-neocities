@@ -326,7 +326,6 @@ body {
   font-family: "Aldrich";
 }
 
-/* ---------- english / português toggle ---------- */
 .lang-toggle {
   display: flex;
   justify-content: center;
@@ -382,7 +381,6 @@ body {
     width: 100%;
   }
 
-  /* stacked layout on mobile, so no sticky column */
   .right {
     position: static;
     max-height: none;
